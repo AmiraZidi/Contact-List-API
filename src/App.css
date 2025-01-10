@@ -1,0 +1,13 @@
+.App{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-left: 170px;
+    padding-right: 170px;
+    margin-top: 40px
+}
+
+.OneCard{
+    margin-bottom: 20px;
+}
