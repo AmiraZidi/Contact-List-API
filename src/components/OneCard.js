@@ -14,8 +14,10 @@ function OneCard({ user }) {
             Company : {user.company.name} <br />
             Phone : {user.phone} <br />
           </Card.Text>
-          <Card.Link href="{user.website}">Website</Card.Link>
-          <Card.Link href="mailto:{user.email}">E-mail</Card.Link>
+          <Card.Link href={`https://${user.website}`} target="_blank" rel="noreferrer">
+            Website
+          </Card.Link>
+          <Card.Link href={`mailto:${user.email}`}>E-mail</Card.Link>
         </Card.Body>
       </Card>
     </div>
