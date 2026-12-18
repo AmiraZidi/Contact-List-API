@@ -12,11 +12,10 @@ function App() {
       .get("https://jsonplaceholder.typicode.com/users")
       .then((res) => setusers(res.data));
   }, []);
-  console.log(users)
   return (
     <div className="App">
       {users.map((el) => (
-        <OneCard user={el} />
+        <OneCard key={el.id} user={el} />
       ))}
     </div>
   );
